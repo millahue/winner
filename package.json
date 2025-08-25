@@ -1,0 +1,48 @@
+{
+  "name": "winner",
+  "version": "0.1.2",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build --turbopack",
+    "start": "next start",
+    "lint": "biome check",
+    "format": "biome format --write",
+    "deploy": "bash ./deploy.sh",
+    "deploy:preview": "bash ./deploy.sh --preview",
+    "deploy:force": "bash ./deploy.sh --force",
+    "deploy:clean": "bash ./deploy.sh --clean",
+    "deploy:login": "bash ./deploy.sh --login",
+    "deploy:chmod": "chmod +x ./deploy.sh"
+  },
+  "engines": {
+    "node": ">=18.x"
+  },
+  "dependencies": {
+    "@ducanh2912/next-pwa": "^10.2.9",
+    "@react-three/drei": "^10.7.4",
+    "@react-three/fiber": "^9.3.0",
+    "@react-three/rapier": "^2.1.0",
+    "next": "15.5.0",
+    "next-pwa": "^5.6.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "three": "^0.179.1",
+    "workbox-cacheable-response": "^7.3.0",
+    "workbox-expiration": "^7.3.0",
+    "workbox-navigation-preload": "^7.3.0",
+    "workbox-precaching": "^7.3.0",
+    "workbox-range-requests": "^7.3.0",
+    "workbox-recipes": "^7.3.0",
+    "workbox-routing": "^7.3.0",
+    "workbox-strategies": "^7.3.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.2.0",
+    "@tailwindcss/postcss": "^4",
+    "@types/minimatch": "^5.1.2",
+    "babel-loader": "^10.0.0",
+    "tailwindcss": "^4.0.0",
+    "wrangler": "^4.32.0"
+  }
+}

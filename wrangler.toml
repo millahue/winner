@@ -1,0 +1,14 @@
+name = "aprendisaje-paralelo"
+type = "javascript"
+account_id = "<TU_ACCOUNT_ID>"
+project_name = "aprendisaje-paralelo"
+compatibility_date = "2025-08-12"
+build_command = "pnpm build && pnpm export"
+root_dir = "."
+[pages]
+directory = "out"
+
+pages_build_output_dir = "out"
+
+[env.production]
+# Puedes agregar variables de entorno aquí

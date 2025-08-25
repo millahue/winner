@@ -1,0 +1,16 @@
+{
+  "name": "Winner App",
+  "short_name": "Winner",
+  "description": "App PWA para gestión de assets 3D, sonidos, videos, texturas.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48 64x64 128x128 256x256 512x512",
+      "type": "image/x-icon"
+    }
+  ]
+}
